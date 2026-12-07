@@ -25,7 +25,7 @@
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.0",
-    "eslint-config-final": "^1.11.14",
+    "eslint-config-final": "^1.11.15",
     "jsdom": "^31.0.1",
     "ng-packagr": "^22.0.0",
     "typescript": "~6.0.2",
